@@ -1,0 +1,6 @@
+__pycache__
+*.log
+.venv
+*.zip
+.test_cache
+build

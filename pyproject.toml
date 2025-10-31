@@ -1,0 +1,23 @@
+[project]
+name = "google-code-golf-2025"
+version = "0.1.0"
+description = "NeurIPS 2025 - Google Code Golf Championship"
+readme = "README.md"
+requires-python = "==3.11.13"
+dependencies = [
+    "deflate>=0.8.1",
+    "jsonformat>=0.0.11",
+    "kaggle>=1.7.4.5",
+    "multiprocess>=0.70.18",
+    "numpy>=2.3.2",
+    "python-minifier>=3.0.0",
+    "requests>=2.32.5",
+    "zopfli>=0.2.3.post1",
+]
+authors = [{ name = "Jeremy Chen", email = "git@sl.intgrah.com" }]
+
+[dependency-groups]
+dev = ["ruff>=0.12.9", "ty>=0.0.1a18"]
+
+[tool.ruff]
+exclude = ["solutions", "build"]
